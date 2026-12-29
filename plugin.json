@@ -1,0 +1,11 @@
+{
+  "name": "batch-markdown",
+  "displayName": "Batch Markdown",
+  "version": "3.0.0",
+  "description": "High-fidelity v3 converter turning local files or folders (PDF, Office, WPS, OpenDocument, EPUB, RTF, HTML/MHTML, email, notebooks, XMind, SQLite, archives, code, images, calendars, contacts, feeds, subtitles) into near-lossless Markdown (.md) with asset extraction, math/table preservation, metadata, and manifest reports.",
+  "suggestedPrompts": [
+    "将指定本地文件夹里的所有文件批量转换为高保真 Markdown",
+    "把单个 PDF 或 Word 文件无损提取为 Markdown（保留图片、公式和批注）",
+    "只转换文件夹中的 PDF、Word、Excel、PPT 和压缩包为 .md 并生成清单"
+  ]
+}
